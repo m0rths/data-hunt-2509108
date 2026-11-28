@@ -10,7 +10,7 @@ $Departamento = "Atención a cliente"
 
 # Dirección y puerto donde escucha la app.
 # "localhost" = solo tu computadora. En la Fase 11 se explica cómo publicarla en la red.
-$Direccion = "localhost"
+$Direccion = "+"
 $Puerto    = 5000
 
 # --- Campos del formulario (Fase 3) ---------------------------------
